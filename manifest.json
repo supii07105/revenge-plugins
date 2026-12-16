@@ -1,0 +1,1 @@
+{"author":"Local","dependencies":{"discord":{"version":"*"},"revenge.api":{"version":">=1 <2"}},"description":"Minimal in-Discord image editor (work in progress): draw, add text, undo, export PNG and swap the uploaded file.","dist":{"script":"index.js"},"format":1,"id":"dev.local.photo-editor-mini","name":"PhotoEditorMini","version":"0.1.0"}
